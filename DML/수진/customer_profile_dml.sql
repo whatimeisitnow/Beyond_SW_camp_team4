@@ -1,0 +1,120 @@
+INSERT INTO customer_profile (user_id, nickname, gender, birth_date, profile_image, notification_setting)
+VALUES
+(2,  '최민',   'M', '1999-08-12', 'https://example.com/profiles/choimin99.jpg', TRUE),
+(4,  '민지',   'F', '1998-11-05', 'https://example.com/profiles/minji88.jpg', TRUE),
+(5,  '서준',   'M', '2000-02-21', 'https://example.com/profiles/seojun77.jpg', FALSE),
+(7,  '예린',   'F', '1999-09-17', 'https://example.com/profiles/yerin55.jpg', TRUE),
+(8,  '대현',   'M', '1997-10-01', 'https://example.com/profiles/daehyun44.jpg', TRUE),
+(10, '지수',   'F', '2001-02-11', 'https://example.com/profiles/jisu22.jpg', TRUE),
+(11, '하연',   'F', '1998-06-15', 'https://example.com/profiles/hayeon66.jpg', TRUE),
+(13, '민호',   'M', '1999-01-03', 'https://example.com/profiles/minho77.jpg', TRUE),
+(14, '은지',   'F', '2000-09-29', 'https://example.com/profiles/eunji88.jpg', FALSE),
+(16, '유진',   'F', '2002-03-19', 'https://example.com/profiles/yujin55.jpg', TRUE),
+(17, '태호',   'M', '1998-07-08', 'https://example.com/profiles/taeho22.jpg', TRUE),
+(19, '슬기',   'F', '1997-12-04', 'https://example.com/profiles/seulgi33.jpg', TRUE),
+(20, '진환',   'M', '1999-05-17', 'https://example.com/profiles/jinhwan77.jpg', TRUE),
+(22, '태민',   'M', '1998-09-23', 'https://example.com/profiles/taemin88.jpg', TRUE),
+(23, '유리',   'F', '2000-10-09', 'https://example.com/profiles/yuri11.jpg', TRUE),
+(25, '소연',   'F', '1999-03-06', 'https://example.com/profiles/soyeon55.jpg', TRUE),
+(26, '규리',   'F', '2001-11-14', 'https://example.com/profiles/gyuri77.jpg', FALSE),
+(28, '서윤',   'F', '2002-04-22', 'https://example.com/profiles/seoyun44.jpg', TRUE),
+(29, '지환',   'M', '1998-02-18', 'https://example.com/profiles/jihwan22.jpg', TRUE);
+
+INSERT INTO customer_profile (user_id, nickname, gender, birth_date, profile_image, notification_setting)
+VALUES
+(31, '윤서',     'F', '1999-07-14', 'https://example.com/profiles/yoonseo66.jpg', TRUE),
+(32, '민석',     'M', '1998-11-03', 'https://example.com/profiles/minseok77.jpg', TRUE),
+(34, '지영',     'F', '2000-02-25', 'https://example.com/profiles/jiyoung55.jpg', TRUE),
+(35, '태현',     'M', '1999-09-17', 'https://example.com/profiles/taehyun22.jpg', TRUE),
+(37, '승민',     'M', '1998-06-29', 'https://example.com/profiles/seungmin44.jpg', TRUE),
+(38, '해인',     'F', '2001-12-12', 'https://example.com/profiles/haein77.jpg', TRUE),
+(40, '수빈',     'F', '2000-05-08', 'https://example.com/profiles/soobin22.jpg', TRUE),
+(41, '지혜',     'F', '1999-03-21', 'https://example.com/profiles/jihye33.jpg', TRUE),
+(43, '서연',     'F', '2000-08-14', 'https://example.com/profiles/seoyeon55.jpg', TRUE),
+(44, '민지',     'F', '1998-10-30', 'https://example.com/profiles/minji66.jpg', TRUE),
+(46, '유나',     'F', '2001-01-05', 'https://example.com/profiles/yuna22.jpg', TRUE),
+(47, '석진',     'M', '1999-07-22', 'https://example.com/profiles/seokjin33.jpg', TRUE),
+(49, '소현',     'F', '2000-09-11', 'https://example.com/profiles/sohyun55.jpg', TRUE),
+(50, '지환',     'M', '1998-12-04', 'https://example.com/profiles/jihwan66.jpg', TRUE),
+(51, '해수',     'F', '2001-03-18', 'https://example.com/profiles/haesoo11.jpg', TRUE),
+(52, '민석',     'M', '1999-05-29', 'https://example.com/profiles/minseok22.jpg', TRUE),
+(54, '예림',     'F', '2000-11-07', 'https://example.com/profiles/yerim44.jpg', TRUE),
+(55, '규리',     'F', '1998-07-21', 'https://example.com/profiles/gyuri55.jpg', TRUE),
+(57, '수민',     'F', '2001-06-14', 'https://example.com/profiles/sumin77.jpg', TRUE),
+(58, '태민',     'M', '1999-08-19', 'https://example.com/profiles/taemin88.jpg', TRUE),
+(60, '소연',     'F', '2000-10-28', 'https://example.com/profiles/soyeon22.jpg', TRUE);
+
+INSERT INTO customer_profile (user_id, nickname, gender, birth_date, profile_image, notification_setting)
+VALUES
+(61, '지혜',     'F', '1999-04-12', 'https://example.com/profiles/jihye33.jpg', TRUE),
+(63, '슬기',     'F', '2000-02-28', 'https://example.com/profiles/seulgi55.jpg', TRUE),
+(64, '유진',     'F', '2001-08-05', 'https://example.com/profiles/yujin66.jpg', TRUE),
+(66, '대현',     'M', '1998-11-19', 'https://example.com/profiles/daehyun88.jpg', TRUE),
+(67, '민지',     'F', '2000-12-03', 'https://example.com/profiles/minji11.jpg', TRUE),
+(69, '서준',     'M', '1999-07-14', 'https://example.com/profiles/seojun33.jpg', TRUE),
+(70, '태현',     'M', '2001-03-20', 'https://example.com/profiles/taehyun44.jpg', TRUE),
+(72, '지환',     'M', '1998-06-25', 'https://example.com/profiles/jihwan66.jpg', TRUE),
+(73, '수빈',     'F', '2000-05-12', 'https://example.com/profiles/soobin77.jpg', TRUE),
+(75, '유나',     'F', '1999-09-09', 'https://example.com/profiles/yuna11.jpg', TRUE),
+(76, '석진',     'M', '2000-01-30', 'https://example.com/profiles/seokjin22.jpg', TRUE),
+(78, '소현',     'F', '2001-07-18', 'https://example.com/profiles/sohyun44.jpg', TRUE),
+(79, '지혜',     'F', '1998-11-05', 'https://example.com/profiles/jihye55.jpg', TRUE),
+(81, '서연',     'F', '2000-06-14', 'https://example.com/profiles/seoyeon77.jpg', TRUE),
+(82, '민석',     'M', '1999-10-22', 'https://example.com/profiles/minseok88.jpg', TRUE),
+(84, '지영',     'F', '2001-02-27', 'https://example.com/profiles/jiyoung22.jpg', TRUE),
+(85, '태현',     'M', '1998-09-12', 'https://example.com/profiles/taehyun33.jpg', TRUE),
+(87, '승민',     'M', '1999-12-04', 'https://example.com/profiles/seungmin55.jpg', TRUE),
+(88, '해인',     'F', '2000-08-21', 'https://example.com/profiles/haein66.jpg', TRUE),
+(90, '수빈',     'F', '2001-03-11', 'https://example.com/profiles/soobin88.jpg', TRUE),
+(91, '지혜',     'F', '1999-05-05', 'https://example.com/profiles/jihye11.jpg', TRUE),
+(93, '서연',     'F', '2000-07-09', 'https://example.com/profiles/seoyeon33.jpg', TRUE),
+(94, '민지',     'F', '2001-11-15', 'https://example.com/profiles/minji44.jpg', TRUE),
+(96, '유나',     'F', '1998-12-29', 'https://example.com/profiles/yuna66.jpg', TRUE),
+(97, '석진',     'M', '2000-04-18', 'https://example.com/profiles/seokjin77.jpg', TRUE),
+(99, '소현',     'F', '1999-09-23', 'https://example.com/profiles/sohyun11.jpg', TRUE),
+(100,'지환',     'M', '2000-06-30', 'https://example.com/profiles/jihwan22.jpg', TRUE);
+
+INSERT INTO customer_profile (user_id, nickname, gender, birth_date, profile_image, notification_setting)
+VALUES
+(101, '해수',     'F', '2000-01-14', 'https://example.com/profiles/haesoo12.jpg', TRUE),
+(102, '민석',     'M', '1999-05-22', 'https://example.com/profiles/minseok23.jpg', TRUE),
+(104, '예림',     'F', '2000-07-19', 'https://example.com/profiles/yerim45.jpg', TRUE),
+(105, '규리',     'F', '1999-03-11', 'https://example.com/profiles/gyuri56.jpg', TRUE),
+(107, '수민',     'F', '2001-02-05', 'https://example.com/profiles/sumin78.jpg', TRUE),
+(108, '태민',     'M', '1998-12-23', 'https://example.com/profiles/taemin89.jpg', TRUE),
+(110, '소연',     'F', '2000-11-14', 'https://example.com/profiles/soyeon23.jpg', TRUE),
+(111, '지혜',     'F', '1999-06-09', 'https://example.com/profiles/jihye34.jpg', TRUE),
+(113, '슬기',     'F', '2001-03-18', 'https://example.com/profiles/seulgi56.jpg', TRUE),
+(114, '유진',     'F', '2000-08-21', 'https://example.com/profiles/yujin67.jpg', TRUE),
+(116, '대현',     'M', '1998-10-12', 'https://example.com/profiles/daehyun89.jpg', TRUE),
+(117, '민지',     'F', '1999-12-05', 'https://example.com/profiles/minji12.jpg', TRUE),
+(119, '서준',     'M', '2000-04-09', 'https://example.com/profiles/seojun34.jpg', TRUE),
+(120, '태현',     'M', '1999-07-22', 'https://example.com/profiles/taehyun45.jpg', TRUE),
+(122, '지환',     'M', '2000-05-17', 'https://example.com/profiles/jihwan67.jpg', TRUE),
+(123, '수빈',     'F', '2001-01-30', 'https://example.com/profiles/soobin78.jpg', TRUE),
+(125, '유나',     'F', '1999-09-11', 'https://example.com/profiles/yuna12.jpg', TRUE),
+(126, '석진',     'M', '2000-02-14', 'https://example.com/profiles/seokjin23.jpg', TRUE),
+(128, '소현',     'F', '2001-06-05', 'https://example.com/profiles/sohyun45.jpg', TRUE),
+(129, '지혜',     'F', '1998-11-30', 'https://example.com/profiles/jihye56.jpg', TRUE),
+(131, '서연',     'F', '2000-08-12', 'https://example.com/profiles/seoyeon78.jpg', TRUE),
+(132, '민석',     'M', '1999-10-01', 'https://example.com/profiles/minseok89.jpg', TRUE),
+(134, '지영',     'F', '2001-01-05', 'https://example.com/profiles/jiyoung23.jpg', TRUE),
+(135, '태현',     'M', '1998-09-22', 'https://example.com/profiles/taehyun34.jpg', TRUE),
+(137, '승민',     'M', '2000-03-18', 'https://example.com/profiles/seungmin56.jpg', TRUE),
+(138, '해인',     'F', '1999-07-11', 'https://example.com/profiles/haein67.jpg', TRUE),
+(140, '수빈',     'F', '2001-04-15', 'https://example.com/profiles/soobin89.jpg', TRUE),
+(141, '지혜',     'F', '1998-12-05', 'https://example.com/profiles/jihye12.jpg', TRUE),
+(143, '서연',     'F', '2000-06-25', 'https://example.com/profiles/seoyeon34.jpg', TRUE),
+(144, '민지',     'F', '2001-09-17', 'https://example.com/profiles/minji45.jpg', TRUE),
+(146, '유나',     'F', '1999-11-22', 'https://example.com/profiles/yuna67.jpg', TRUE),
+(147, '석진',     'M', '2000-05-30', 'https://example.com/profiles/seokjin78.jpg', TRUE),
+(149, '소현',     'F', '2001-03-09', 'https://example.com/profiles/sohyun12.jpg', TRUE),
+(150, '지환',     'M', '1999-08-14', 'https://example.com/profiles/jihwan23.jpg', TRUE);
+
+
+
+
+
+
+
+
