@@ -1,7 +1,7 @@
 
 
-DELETE FROM users;
-ALTER TABLE users AUTO_INCREMENT = 1;
+-- DELETE FROM users;
+-- ALTER TABLE users AUTO_INCREMENT = 1;
 
 INSERT INTO users (role_code, username, password, email, phone, status, created_at, updated_at)
 VALUES

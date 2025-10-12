@@ -1,5 +1,5 @@
 -- 데이터 삽입 (report_id 0으로 일괄 삽입)
-
+ 
 INSERT INTO facility
 (facility_id, type, name, capacity, description, status, address, is_reservable, created_at, category_id, report_id, region_id)
 VALUES
