@@ -1,12 +1,3 @@
-ALTER TABLE facility_business_hours
-DROP COLUMN day_of_week;
-
-ALTER TABLE facility_business_hours
-ADD COLUMN is_holiday ENUM('MON','TUE','WED','THU','FRI','SAT','SUN') NULL AFTER business_hour_id;
-
-ALTER TABLE facility_business_hours AUTO_INCREMENT = 1;
-
-
 -- 데이터 삽입
 INSERT INTO facility_business_hours
 (business_hour_id, open_time, close_time, is_holiday, is_closed, facility_id)
